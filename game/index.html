@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gobble Rescue 2 — Flock United</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #1d1208; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; font-family: sans-serif; }
+  #wrap { position: relative; width: min(1280px, 100vw); aspect-ratio: 16 / 9; }
+  canvas { display: block; width: 100%; height: 100%; background: #ffd98a; cursor: pointer; }
+  #hint {
+    position: absolute; left: 0; right: 0; bottom: -28px; text-align: center;
+    color: #c9a227; font-size: 13px; letter-spacing: 0.04em;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint">SPACE jump &middot; hold SPACE to glide &middot; &darr; slide / stomp &middot; SHIFT dash &middot; C decoy &middot; P pause &middot; M mute</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
